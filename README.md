@@ -163,7 +163,7 @@ JNN College of Engineering
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/gombea)
 
-📧 **Email:** Add your professional email here.
+📧 **Email:vaishnavichitragar@gmail.com** Add your professional email here.
 
 🌐 **Portfolio:** Coming Soon
 
